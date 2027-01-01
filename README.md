@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/ive-logo-dark.svg">
-    <img src="assets/ive-logo-light.svg" alt="I.V.E." width="488">
-  </picture>
+  <img src="assets/ive-logo-dark.svg" alt="I.V.E." width="488">
 </p>
 
 <p align="center"><strong>Intents · Verifiable constraints · Evidence</strong></p>

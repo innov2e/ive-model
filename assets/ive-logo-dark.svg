@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488 160" width="488" height="160" role="img" aria-label="I.V.E.">
+  <rect width="488" height="160" fill="#16233F"></rect>
   <path fill="#E09F1F" d="M32.00 52.00 L88.00 80.00 L32.00 108.00 Z"></path>
   <path fill="none" stroke="#E8806A" stroke-width="9.52" stroke-linecap="butt" stroke-linejoin="miter" d="M103.96 68.80 V56.76 H150.44 V103.24 H103.96 V91.20"></path>
   <rect fill="#93C4A0" x="174.24" y="77.14" width="40.32" height="5.71"></rect>
