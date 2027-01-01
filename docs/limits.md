@@ -1,4 +1,4 @@
-# 5. Limits, risks and objections
+# Limits, risks and objections
 
 Some of the available evidence directly challenges the model. This page reports it without softening it.
 
@@ -59,4 +59,4 @@ There is no proven answer today. Using exception handling as a training ground i
 
 ---
 
-Previous: [4. Adoption](04-adoption.md) · Next: [6. Evidence and validation](06-evidence.md)
+Previous: [Adoption](adoption.md) · Next: [Evidence and validation](evidence.md)

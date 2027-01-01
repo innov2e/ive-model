@@ -1,10 +1,17 @@
-# 2. The model
+# The model
 
 - [Purpose](#purpose)
 - [Principles](#principles)
 - [The seven elements](#the-seven-elements)
 - [Human roles](#human-roles)
 - [Elements in detail](#elements-in-detail)
+  - [1. Purpose and intents](#1-purpose-and-intents)
+  - [2. Operating constitution](#2-operating-constitution)
+  - [3. Shared context](#3-shared-context)
+  - [4. Agent registry](#4-agent-registry)
+  - [5. Decision rights](#5-decision-rights)
+  - [6. Evidence trail](#6-evidence-trail)
+  - [7. Learning](#7-learning)
 - [Relationships](#relationships)
 - [Coherence rules](#coherence-rules)
 - [Tensions](#tensions)
@@ -48,10 +55,10 @@ The model is **not**:
 | --- | --- | --- | --- | --- |
 | 1 | Purpose and intents | Core (I) | What must be true at the end? | Intent card |
 | 2 | Operating constitution | Core (V) | Within what limits may we act? | Versioned rules and fixed rails |
-| 3 | Shared context | Enabling | What must we know to act well? | Source catalogue |
+| 3 | Shared context | Enabling | What must we know to act well? | Context catalogue |
 | 4 | Agent registry | Enabling | Who acts, and with what permissions? | Agent record |
 | 5 | Decision rights | Enabling | Who decides, and with how much autonomy? | Autonomy matrix |
-| 6 | Evidence trail | Core (E) | How do we show what happened? | Tamper-proof action log |
+| 6 | Evidence trail | Core (E) | How do we show what happened? | Tamper-proof evidence records |
 | 7 | Learning | Cycle | What must change, and on what data? | Periodic review record |
 
 The **core** gives the model its name; without any one of its three elements, the model does not exist. The **enabling** elements make execution possible. The **cycle** keeps the others aligned over time.
@@ -116,7 +123,7 @@ Every rule states its source, owner and version.
 
 Shared context is what people and agents need to know: documents, operational data, past decisions, historical exceptions, and knowledge that today exists only in people's heads.
 
-**Each source states:** owner, reliability level, date of last update, who may read it.
+**Each source states:** owner, reliability level, date of last update, who may read it. Use the [template](../templates/context-catalogue.md).
 
 **Example:** "Supplier X issues one cumulative invoice at month end. Do not flag missing interim invoices as an anomaly." Owner: head of administration.
 
@@ -167,7 +174,7 @@ These are target levels. At the start, every decision is at A1. The matrix cover
 
 The evidence trail is the record of what was done. It cannot be changed once written. It serves to reconstruct a decision, attribute it and demonstrate compliance.
 
-**A record contains:** intent served, action taken, who acted (agent or person), rules applied and their version, sources consulted, AI model version, human approval where required, outcome.
+**A record contains:** intent served, action taken, who acted (agent or person), rules applied and their version, sources consulted, AI model version, human approval where required, outcome. Use the [template](../templates/evidence-record.md).
 
 ```yaml
 intent: supplier invoice to payment
@@ -188,7 +195,7 @@ outcome: recorded
 
 Learning is the periodic review that uses the trail to correct the other elements. Work improves by changing intents, rules, context and autonomy levels, not by rewriting steps.
 
-**A review contains:** a fixed schedule, the period's exceptions and errors, decisions to change something with the data that justify each one, and a check of the effect at the next review.
+**A review contains:** a fixed schedule, the period's exceptions and errors, decisions to change something with the data that justify each one, and a check of the effect at the next review. Use the [template](../templates/review-record.md).
 
 **Example:** in one month, twelve invoices from the same supplier reach the exception handler because the order number is in an unusual field. The review adds a note to the context. The next review checks that those exceptions have stopped.
 
@@ -233,4 +240,4 @@ Rule 7 comes from Project Vend, where the supervising agent ran on the same mode
 
 ---
 
-Previous: [1. Origin](01-origin.md) · Next: [3. Metrics](03-metrics.md)
+Previous: [Origin](origin.md) · Next: [Metrics](metrics.md)

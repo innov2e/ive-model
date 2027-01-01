@@ -1,4 +1,4 @@
-# 1. Origin: needs and hypotheses
+# Origin: needs and hypotheses
 
 The model starts from a question: can a company without processes, run with AI agents, exist? Taken literally, no. A company without goals, constraints, responsibilities and memory cannot be managed, and in many jurisdictions it would not be lawful. What can exist is a company whose processes are not written in advance, but generated as needed from intents and constraints.
 
@@ -52,7 +52,7 @@ The model rests on seven hypotheses of unequal strength.
 | H6 | An agent's autonomy can grow by degrees, based on measured reliability | Similar to gradual release in software engineering | Reasonable hypothesis, not validated for business decisions |
 | H7 | Expertise shifts from knowing how to execute to knowing how to judge and answer for the result | BCG-Harvard study on errors outside AI's capabilities [[10]](references.md#r10) | Partly supported |
 
-[Evidence and validation](06-evidence.md) explains how each untested hypothesis could be proved wrong.
+[Evidence and validation](evidence.md) explains how each untested hypothesis could be proved wrong.
 
 ## What the model inherits
 
@@ -63,4 +63,4 @@ The model rests on seven hypotheses of unequal strength.
 
 ---
 
-Next: [2. The model](02-model.md)
+Next: [The model](model.md)

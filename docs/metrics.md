@@ -1,4 +1,4 @@
-# 3. Metrics
+# Metrics
 
 Each element has its own metrics, and seven global metrics assess the model as a whole. All are proposals: none has validated reference values yet. Each domain owner sets thresholds after an initial measurement period.
 
@@ -49,4 +49,4 @@ Each element has its own metrics, and seven global metrics assess the model as a
 
 ---
 
-Previous: [2. The model](02-model.md) · Next: [4. Adoption](04-adoption.md)
+Previous: [The model](model.md) · Next: [Adoption](adoption.md)

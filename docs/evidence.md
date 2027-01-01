@@ -1,4 +1,4 @@
-# 6. Evidence and validation
+# Evidence and validation
 
 Evidence supports only some parts of the model. The others are hypotheses, and one is openly speculative. The model needs field trials before anyone presents it as an established method.
 
@@ -43,4 +43,4 @@ If you run one of these tests, please share the result, positive or negative, in
 
 ---
 
-Previous: [5. Limits and objections](05-limits.md) · Next: [References](references.md)
+Previous: [Limits and objections](limits.md) · Next: [References](references.md)

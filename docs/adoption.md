@@ -1,4 +1,4 @@
-# 4. Adoption
+# Adoption
 
 Introduce the model in a single domain, with agents that can only propose at first. Extend it when the measurements justify doing so.
 
@@ -79,4 +79,4 @@ These phases are not an imposed procedure. They are the path execution follows i
 
 ---
 
-Previous: [3. Metrics](03-metrics.md) · Next: [5. Limits and objections](05-limits.md)
+Previous: [Metrics](metrics.md) · Next: [Limits and objections](limits.md)

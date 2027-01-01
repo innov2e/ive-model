@@ -9,7 +9,7 @@ The I.V.E. model describes a company in which work is not prescribed as a fixed 
 People and AI agents choose the steps as the work happens. An AI agent is a program, based on a language model, that chooses its own actions to reach an assigned goal.
 
 > [!IMPORTANT]
-> **Status: original proposal, not yet validated in the field.** No company has adopted the model so far. [Evidence and validation](docs/06-evidence.md) separates what is supported from what is still a hypothesis.
+> **Status: original proposal, not yet validated in the field.** No company has adopted the model so far. [Evidence and validation](docs/evidence.md) separates what is supported from what is still a hypothesis.
 
 ## Why it exists
 
@@ -31,26 +31,28 @@ flowchart TD
     L -.->|updates intents, rules, context and autonomy| I
 ```
 
+The model has seven elements. Each name links to its description, each artifact to a template.
+
 | Element | Question it answers | Artifact |
 | --- | --- | --- |
-| 1. Purpose and intents | What must be true at the end? | [Intent card](templates/intent-card.md) |
-| 2. Operating constitution | Within what limits may we act? | [Constitution](templates/constitution.md) |
-| 3. Shared context | What must we know to act well? | Source catalogue |
-| 4. Agent registry | Who acts, and with what permissions? | [Agent record](templates/agent-registry.md) |
-| 5. Decision rights | Who decides, and with how much autonomy? | [Autonomy matrix](templates/autonomy-matrix.md) |
-| 6. Evidence trail | How do we show what happened? | Tamper-proof action log |
-| 7. Learning | What must change, and on what data? | Periodic review record |
+| [1. Purpose and intents](docs/model.md#1-purpose-and-intents) | What must be true at the end? | [Intent card](templates/intent-card.md) |
+| [2. Operating constitution](docs/model.md#2-operating-constitution) | Within what limits may we act? | [Constitution](templates/constitution.md) |
+| [3. Shared context](docs/model.md#3-shared-context) | What must we know to act well? | [Context catalogue](templates/context-catalogue.md) |
+| [4. Agent registry](docs/model.md#4-agent-registry) | Who acts, and with what permissions? | [Agent record](templates/agent-registry.md) |
+| [5. Decision rights](docs/model.md#5-decision-rights) | Who decides, and with how much autonomy? | [Autonomy matrix](templates/autonomy-matrix.md) |
+| [6. Evidence trail](docs/model.md#6-evidence-trail) | How do we show what happened? | [Tamper-proof evidence records](templates/evidence-record.md) |
+| [7. Learning](docs/model.md#7-learning) | What must change, and on what data? | [Periodic review record](templates/review-record.md) |
 
 ## Where to start
 
 | If you want to | Read |
 | --- | --- |
-| Understand the reasoning behind the model | [1. Origin](docs/01-origin.md) |
-| Learn the elements, roles and rules | [2. The model](docs/02-model.md) |
-| Know what to measure | [3. Metrics](docs/03-metrics.md) |
-| Apply it to one area of your company | [4. Adoption](docs/04-adoption.md), then the [templates](templates/) |
-| Challenge it | [5. Limits and objections](docs/05-limits.md) |
-| Check what it rests on | [6. Evidence and validation](docs/06-evidence.md) and [References](docs/references.md) |
+| Understand the reasoning behind the model | [Origin](docs/origin.md) |
+| Learn the elements, roles and rules | [The model](docs/model.md) |
+| Know what to measure | [Metrics](docs/metrics.md) |
+| Apply it to one area of your company | [Adoption](docs/adoption.md), then the [templates](templates/) |
+| Challenge it | [Limits and objections](docs/limits.md) |
+| Check what it rests on | [Evidence and validation](docs/evidence.md) and [References](docs/references.md) |
 | Place it in the Italian and EU legal context | [Annex: Italy and the EU](docs/annex-italy-eu.md) |
 
 The examples use **Alfa Servizi**, an invented company. Its names, thresholds and results are illustrative.
