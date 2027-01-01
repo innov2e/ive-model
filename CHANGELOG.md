@@ -1,0 +1,12 @@
+# Changelog
+
+Notable changes to the I.V.E. model and its documentation.
+
+## 0.1.0 - 2027-01-01
+
+First public version.
+
+- Reference documentation in English: origin, model, metrics, adoption, limits, evidence, references.
+- Annex on the Italian and EU legal context.
+- Templates: intent card, operating constitution, agent registry, autonomy matrix.
+- Four autonomy levels (A1 to A4).
