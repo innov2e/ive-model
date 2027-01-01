@@ -4,6 +4,7 @@ Notable changes to the I.V.E. model and its documentation.
 
 ## Unreleased
 
+- Model description: three reliability levels for sources, autonomy level in evidence records, corrections always written as new records.
 - Templates added for the context catalogue, evidence record and review record: all seven elements now have one.
 - Chapter numbers removed from titles and file names in `docs/`, so that chapters are not mistaken for the seven elements. Links to the old file names no longer work.
 - Logos added in twelve SVG variants, with English and Italian taglines, licensed under CC BY-ND 4.0. Documentation and templates remain under CC BY 4.0.

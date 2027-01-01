@@ -125,6 +125,12 @@ Shared context is what people and agents need to know: documents, operational da
 
 **Each source states:** owner, reliability level, date of last update, who may read it. Use the [template](../templates/context-catalogue.md).
 
+Reliability has three levels:
+
+- **High:** the source can be used as is.
+- **Medium:** check it before an important decision.
+- **Low:** use it only as a hint, never as the sole basis for a decision.
+
 **Example:** "Supplier X issues one cumulative invoice at month end. Do not flag missing interim invoices as an anomaly." Owner: head of administration.
 
 **Common mistake:** cleaning all company data before starting. The sources used in the domain only need an owner and a declared reliability level.
@@ -172,15 +178,16 @@ These are target levels. At the start, every decision is at A1. The matrix cover
 
 ### 6. Evidence trail
 
-The evidence trail is the record of what was done. It cannot be changed once written. It serves to reconstruct a decision, attribute it and demonstrate compliance.
+The evidence trail is the record of what was done. It cannot be changed once written: a correction is always a new record that refers to the one it corrects. It serves to reconstruct a decision, attribute it and demonstrate compliance.
 
-**A record contains:** intent served, action taken, who acted (agent or person), rules applied and their version, sources consulted, AI model version, human approval where required, outcome. Use the [template](../templates/evidence-record.md).
+**A record contains:** intent served, action taken, who acted (agent or person), autonomy level in force if an agent acted, rules applied and their version, sources consulted, AI model version, human approval where required, outcome. Use the [template](../templates/evidence-record.md).
 
 ```yaml
 intent: supplier invoice to payment
 action: proposed accounting entry for invoice 118, supplier X
 performed_by: invoice matching agent, version 3
 ai_model: <provider, model, version>
+autonomy_level: A2
 rules_applied:
   - payment threshold, version 2
   - separation of duties, version 1
