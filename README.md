@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/ive-logo-dark.svg" alt="I.V.E." width="488">
+  <img src="assets/logo/ive-logo-dark.svg" alt="I.V.E." width="488">
 </p>
 
 <p align="center"><strong>Intents · Verifiable constraints · Evidence</strong></p>
@@ -59,12 +59,24 @@ The examples use **Alfa Servizi**, an invented company. Its names, thresholds an
 
 Criticism, counter-evidence and field reports are welcome: open an [issue](https://github.com/innov2e/ive-model/issues). Reports of failed trials are as useful as successful ones. Changes are listed in the [changelog](CHANGELOG.md).
 
-## License and attribution
+## Licenses and attribution
 
-The documentation and templates are licensed under [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0). You may share and adapt them, including commercially, if you give appropriate credit, link to the license and indicate any changes.
+This repository uses two Creative Commons licenses: one for the content, one for the logos.
 
-Suggested credit: *"The I.V.E. model" by Vittorio Della Rossa, https://github.com/innov2e/ive-model, CC BY 4.0.*
+| | Applies to | In short |
+| --- | --- | --- |
+| <a href="https://creativecommons.org/licenses/by/4.0/"><img src="assets/licenses/cc-by.png" alt="CC BY 4.0" width="120"></a> | Documentation and templates: everything except `assets/` | You may share **and adapt** it, including commercially, with credit. [Full text](LICENSE) |
+| <a href="https://creativecommons.org/licenses/by-nd/4.0/"><img src="assets/licenses/cc-by-nd.png" alt="CC BY-ND 4.0" width="120"></a> | I.V.E. logos in [`assets/logo/`](assets/logo/) | You may share them, including commercially, with credit, but **not share modified versions**. [Full text](assets/logo/LICENSE) |
 
-The I.V.E. logo in `assets/` is not covered by this license.
+Both licenses ask you to credit the author and link to the license. CC BY also asks you to say whether you made changes. Neither lets you suggest that the author endorses you, and neither grants trademark rights.
+
+If you adapt the documentation, you may keep the I.V.E. logo only if you leave it unmodified and do not present your version as the official one.
+
+Suggested credits:
+
+- *"The I.V.E. model" by Vittorio Della Rossa, https://github.com/innov2e/ive-model, CC BY 4.0.*
+- *I.V.E. logo by Vittorio Della Rossa, https://github.com/innov2e/ive-model, CC BY-ND 4.0.*
+
+The Creative Commons license buttons in `assets/licenses/` are trademarks of Creative Commons and are not covered by these licenses.
 
 The original Italian name is *Impresa a Intenti, Vincoli ed Evidenze*.
