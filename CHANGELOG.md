@@ -4,7 +4,7 @@ Notable changes to the I.V.E. model and its documentation.
 
 ## Unreleased
 
-- Logos added in nine SVG variants, licensed under CC BY-ND 4.0. Documentation and templates remain under CC BY 4.0.
+- Logos added in twelve SVG variants, with English and Italian taglines, licensed under CC BY-ND 4.0. Documentation and templates remain under CC BY 4.0.
 
 ## 0.1.0 - 2027-01-01
 

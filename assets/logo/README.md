@@ -6,6 +6,7 @@ The logos in this folder are licensed under [Creative Commons Attribution-NoDeri
 | --- | --- | --- | --- |
 | **Use on** | White or light backgrounds | Any background; its dark blue is built in | Dark backgrounds only |
 | **Logo** | [SVG](ive-logo-light.svg) | [SVG](ive-logo-dark.svg) | [SVG](ive-logo-dark-transparent.svg) |
+| **Logo with English tagline** | [SVG](ive-logo-tagline-en-light.svg) | [SVG](ive-logo-tagline-en-dark.svg) | [SVG](ive-logo-tagline-en-dark-transparent.svg) |
 | **Logo with Italian tagline** | [SVG](ive-logo-tagline-it-light.svg) | [SVG](ive-logo-tagline-it-dark.svg) | [SVG](ive-logo-tagline-it-dark-transparent.svg) |
 | **Mark only** | [SVG](ive-mark-light.svg) | [SVG](ive-mark-dark.svg) | [SVG](ive-mark-dark-transparent.svg) |
 
