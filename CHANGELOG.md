@@ -2,7 +2,7 @@
 
 Notable changes to the I.V.E. model and its documentation.
 
-## Unreleased
+## 0.2.0 - 2027-01-01
 
 - Model description: three reliability levels for sources, autonomy level in evidence records, corrections always written as new records.
 - Templates added for the context catalogue, evidence record and review record: all seven elements now have one.
